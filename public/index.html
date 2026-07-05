@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohalla Connect</title>
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__brand">
+      <img src="/logo.svg" alt="Mohalla Connect" class="app-header__logo">
+    </div>
+    <div class="app-header__location" id="locationIndicator" data-i18n="header.setLocation">Set your location</div>
+    <div class="app-header__actions">
+      <select id="langSwitcher" class="lang-switcher" aria-label="Language"></select>
+      <button id="profileBtn" class="icon-btn" aria-label="Profile" data-i18n-title="nav.profile">
+        <img id="profileAvatar" class="avatar avatar--sm" src="/img/avatar-placeholder.svg" alt="">
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="app-main"></main>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <a href="#/feed" class="bottom-nav__item" data-route="feed">
+      <span class="bottom-nav__icon">🏠</span><span data-i18n="nav.feed">Feed</span>
+    </a>
+    <a href="#/business" class="bottom-nav__item" data-route="business">
+      <span class="bottom-nav__icon">🏪</span><span data-i18n="nav.business">Business</span>
+    </a>
+    <a href="#/compose" class="bottom-nav__item bottom-nav__item--fab" data-route="compose" aria-label="New post">
+      <span class="bottom-nav__fab">+</span>
+    </a>
+    <a href="#/society" class="bottom-nav__item" data-route="society">
+      <span class="bottom-nav__icon">🏘️</span><span data-i18n="nav.society">Society</span>
+    </a>
+    <a href="#/profile" class="bottom-nav__item" data-route="profile">
+      <span class="bottom-nav__icon">👤</span><span data-i18n="nav.profile">Profile</span>
+    </a>
+  </nav>
+
+  <div id="modalRoot" class="modal-root" hidden></div>
+  <div id="toastRoot" class="toast-root"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

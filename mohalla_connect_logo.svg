@@ -1,0 +1,16 @@
+<svg width="320" height="160" viewBox="0 0 320 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mohalla Connect logo">
+  <title>Mohalla Connect logo — Concept 1 (the mohalla hex)</title>
+  <!-- Icon: H3 hexagonal neighborhood cell with a neighbor inside -->
+  <g transform="translate(14,22)">
+    <path d="M55 6 L101 32 L101 84 L55 110 L9 84 L9 32 Z"
+          fill="none" stroke="#0B5ED7" stroke-width="7"
+          stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="55" cy="48" r="15" fill="#F97316"/>
+    <path d="M55 66 C36 66 30 82 30 94 L80 94 C80 82 74 66 55 66 Z" fill="#0B5ED7"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="140" y="92" font-family="Inter, Segoe UI, system-ui, sans-serif"
+        font-size="34" font-weight="600" fill="#11243E">Mohalla<tspan fill="#F97316">.</tspan></text>
+  <text x="142" y="116" font-family="Inter, Segoe UI, system-ui, sans-serif"
+        font-size="15" font-weight="500" letter-spacing="3" fill="#0B5ED7">CONNECT</text>
+</svg>
